@@ -48,7 +48,7 @@ The resume layout is structured simply and practically:
 * **Photo & Signature Upload:** Add a formal 1:1 photo, upload a digital signature, and adjust signature size and positioning with natural overlap.
 * **Curated Color Palettes:** Choose from 4 high-contrast, paper-legible palettes (Classic Navy & Amber, Forest Emerald & Teal, Executive Burgundy & Bronze, Modern Graphite & Slate) that harmonize headings, accents, icons, and background patterns.
 * **Selectable Header Patterns:** Choose between 3 original clean-room vector graphics (Concentric Dots, Honeycomb, Wavy Curves) or a plain minimalist layout.
-* **.resume Project Backup & Restore:** Export full resume project data to a `.resume` file (or import `.resume`/`.json` files) to easily transfer between computers.
+* **.resume Project Backup & Restore:** Export full resume project data to a `.resume` file to easily transfer between computers.
 * **Standalone PDF View:** Open your resume in a dedicated distraction-free browser window configured with exact A4 dimensions and quick print access.
 * **PDF Export:** Print or save directly to PDF using your browser's print dialog.
 * **Blank & Sample Templates:** Start fresh with a clean blank template with guide placeholders or restore the sample template anytime.
